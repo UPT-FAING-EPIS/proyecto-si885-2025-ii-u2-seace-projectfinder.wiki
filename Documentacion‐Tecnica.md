@@ -5,8 +5,9 @@ Este documento describe la **arquitectura técnica**, la estructura de datos y l
 ---
 
 ## 🧱 Arquitectura General
-´´´mermaid
+
 graph LR
     U[👤 Usuario] --> UI[🖥️ Interfaz de Usuario<br/>(React / Flutter Web)]
     UI --> API[🌐 API REST<br/>(Node.js)]
     API --> DB[(🗄️ Base de Datos<br/>(MySQL))]
+
